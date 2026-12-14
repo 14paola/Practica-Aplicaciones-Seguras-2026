@@ -8,8 +8,3 @@ def huella_de_ficha_ficticia():
 
 def codigo_de_demostracion():
     return random.randint(100000, 999999)
-
-
-# Prueba temporal de seguridad - Quality Gate
-def prueba_hash_inseguro():
-    return hashlib.md5(b"prueba-quality-gate-utp").hexdigest()
