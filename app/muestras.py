@@ -11,5 +11,5 @@ def codigo_de_demostracion():
 
 
 # Prueba temporal de seguridad - Quality Gate
-def prueba_vulnerable(dato):
-    return eval(dato)
+def prueba_hash_inseguro():
+    return hashlib.md5(b"prueba-quality-gate-utp").hexdigest()
