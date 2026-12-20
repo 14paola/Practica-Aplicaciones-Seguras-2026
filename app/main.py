@@ -118,11 +118,7 @@ class LoginRequest(BaseModel):
 
 @app.post("/login")
 def login(datos: LoginRequest, request: Request):
-    log.warning(
-        "login_fallido usuario=%r ruta=%s",
-        datos.usuario,
-        request.url.path
-    )
+    log.warning("login_fallido ruta=/login")
 
     raise HTTPException(
         status_code=401,
