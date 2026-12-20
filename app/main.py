@@ -2,7 +2,7 @@ import sqlite3
 
 from fastapi import FastAPI, HTTPException
 
-app = FastAPI(title="Aplicaciones Seguras UTP")
+app = FastAPI(title="Aplicaciones Seguras UTP - CI/CD Seguro")
 
 
 def build_catalog():
